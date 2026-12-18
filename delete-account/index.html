@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excluir conta e dados — Rota Boa</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #F4FAF6; color: #1E293B; font-family: "Nunito Sans", system-ui, -apple-system, sans-serif; padding: 24px; }
+    .container { max-width: 680px; margin: 0 auto; }
+    .back { display: inline-flex; align-items: center; gap: 6px; color: #5B6474; text-decoration: none; font-size: 14px; font-weight: 700; margin-bottom: 28px; }
+    .back:hover { color: #0B8F40; }
+    .header { background: #0B8F40; color: #fff; border-radius: 24px; padding: 24px; margin-bottom: 24px; border-bottom: 5px solid #05602A; }
+    .header h1 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 26px; font-weight: 800; margin-bottom: 8px; }
+    .header p { font-size: 14px; line-height: 1.7; color: #E6F7EC; }
+    .header p + p { margin-top: 8px; }
+    .header a { color: #FFC93C; }
+    .section { background: #fff; border: 2px solid #E2E8F0; border-radius: 20px; padding: 20px; margin-bottom: 14px; }
+    .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .icon { width: 38px; height: 38px; border-radius: 12px; background: #DDF6E6; display: flex; align-items: center; justify-content: center; font-size: 19px; flex-shrink: 0; }
+    h2 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 17px; font-weight: 800; }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    li { display: flex; gap: 10px; align-items: flex-start; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #16C25A; margin-top: 9px; flex-shrink: 0; }
+    li p, .section > p { color: #334155; font-size: 15px; line-height: 1.7; }
+    .section > p + p, .section > p + ul, .section > ul + p { margin-top: 10px; }
+    a { color: #0B8F40; font-weight: 700; }
+    .btn { display: block; text-align: center; padding: 15px 20px; border-radius: 18px; background: #0B8F40; border-bottom: 5px solid #05602A; color: #fff; text-decoration: none; font-weight: 800; font-size: 16px; margin-top: 14px; }
+    .footer { text-align: center; margin-top: 28px; padding-bottom: 48px; color: #5B6474; font-size: 13px; line-height: 1.7; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="../">← Voltar</a>
+    <div class="header">
+      <h1>Excluir conta e dados</h1>
+      <p>Como apagar a sua conta do <strong>Rota Boa</strong> e todos os dados ligados a ela. Desenvolvido por <strong>Sertão Tech</strong>.</p>
+      <p>Última atualização: 18 de dezembro de 2026.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-head"><div class="icon">📱</div><h2>Pelo aplicativo (na hora)</h2></div>
+      <ul><li><div class="dot"></div><p>Abra o Rota Boa e entre na aba <strong>Perfil</strong>.</p></li><li><div class="dot"></div><p>Toque em <strong>Excluir conta</strong> e confirme.</p></li><li><div class="dot"></div><p>Sua conta e todos os seus dados são apagados imediatamente.</p></li></ul>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="icon">✉️</div><h2>Sem o aplicativo</h2></div>
+      <p>Envie um e-mail para <a href="mailto:sertaotech1@gmail.com?subject=Excluir%20minha%20conta%20do%20Rota%20Boa">sertaotech1@gmail.com</a>, a partir do mesmo e-mail que você usa no login, com o assunto “Excluir minha conta do Rota Boa”. Apagamos tudo em até 15 dias e confirmamos por e-mail.</p><a class="btn" href="mailto:sertaotech1@gmail.com?subject=Excluir%20minha%20conta%20do%20Rota%20Boa">Pedir a exclusão por e-mail</a>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="icon">🗑️</div><h2>O que é apagado</h2></div>
+      <ul><li><div class="dot"></div><p>Conta de login (nome, e-mail e foto).</p></li><li><div class="dot"></div><p>Todas as suas avaliações, comentários e versões anteriores.</p></li><li><div class="dot"></div><p>Visitas confirmadas e respostas do “Valeu a parada?”.</p></li><li><div class="dot"></div><p>Favoritos e denúncias que você fez.</p></li><li><div class="dot"></div><p>Não guardamos cópias depois da exclusão, salvo se a lei exigir.</p></li></ul>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="icon">✂️</div><h2>Quer apagar só parte?</h2></div>
+      <ul><li><div class="dot"></div><p>No app você pode apagar uma avaliação ou só o comentário, sem excluir a conta.</p></li><li><div class="dot"></div><p>Em <strong>Perfil → Baixar meus dados</strong> você recebe uma cópia de tudo antes de excluir.</p></li></ul>
+    </div>
+    <p class="footer">Rota Boa · desenvolvido por Sertão Tech<br />Contato: <a href="mailto:sertaotech1@gmail.com">sertaotech1@gmail.com</a></p>
+  </div>
+</body>
+</html>
