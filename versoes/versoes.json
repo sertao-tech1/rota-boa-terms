@@ -1,0 +1,26 @@
+[
+  {
+    "versao": "2026-12-18.2",
+    "atualizado": "18 de dezembro de 2026",
+    "termos": {
+      "url": "https://sertao-tech1.github.io/rota-boa-terms/versoes/2026-12-18.2/terms/",
+      "sha256": "fbafd196457295a4359c401ba960b4b53d7adf812db84b6c92a69992a5bb032c"
+    },
+    "privacidade": {
+      "url": "https://sertao-tech1.github.io/rota-boa-terms/versoes/2026-12-18.2/privacy-policy/",
+      "sha256": "6d80634a025e5c7093208f6fea60189875df633d48bd2b63b02c6c54c913f46f"
+    }
+  },
+  {
+    "versao": "2026-12-18",
+    "atualizado": "18 de dezembro de 2026",
+    "termos": {
+      "url": "https://sertao-tech1.github.io/rota-boa-terms/versoes/2026-12-18/terms/",
+      "sha256": "0073d7144b04d86786978932017eb148b89ae89b3ae43dfc6f6d3ba8fa6abcec"
+    },
+    "privacidade": {
+      "url": "https://sertao-tech1.github.io/rota-boa-terms/versoes/2026-12-18/privacy-policy/",
+      "sha256": "a0e1d8aee4b703eca1c13e4e85e090eeacec0e40d43b1270a566abb80d0a6f0d"
+    }
+  }
+]
